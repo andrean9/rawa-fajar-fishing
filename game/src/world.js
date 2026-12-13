@@ -92,8 +92,10 @@ export function skyAt(hour, grey) {
 // Sun arcs east (right) to west (left) across the swamp; moon after 19:00.
 export function sunPosition(hour) {
   const t = (hour - 5.6) / (18.8 - 5.6);
-  const x = lerp(1020, 260, t);
-  const y = 452 - Math.sin(Math.max(0, Math.min(1, t)) * Math.PI) * 330;
+  const x = lerp(905, 315, t);
+  // sqrt() lifts the sun quickly off the ridge so dawn shows a real disc,
+  // not just glow behind the hills.
+  const y = 448 - Math.sqrt(Math.sin(Math.max(0, Math.min(1, t)) * Math.PI)) * 302;
   return { x, y, up: hour > 5.7 && hour < 18.9 };
 }
 

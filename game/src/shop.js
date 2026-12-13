@@ -7,8 +7,8 @@ export const SHOP_ITEMS = [
     id: 'rod', name: 'Rod', icon: 'rod',
     tiers: [
       { name: 'Bamboo Rod',      price: 0,    note: 'Cast reach 62%' },
-      { name: 'Fiberglass Rod',  price: 420,  note: 'Cast reach 82%, steadier aim' },
-      { name: 'Carbon Rod',      price: 1250, note: 'Cast reach 100%, pinpoint aim' },
+      { name: 'Fiberglass Rod',  price: 420,  note: 'Reach 82%, steadier aim' },
+      { name: 'Carbon Rod',      price: 1250, note: 'Reach 100%, pinpoint aim' },
     ],
   },
   {
@@ -16,7 +16,7 @@ export const SHOP_ITEMS = [
     tiers: [
       { name: 'Hand Reel',   price: 0,    note: 'Reel speed 1.0x' },
       { name: 'Spinning Reel', price: 380, note: 'Reel speed 1.35x' },
-      { name: 'Baitcaster',  price: 1100, note: 'Reel speed 1.7x, smooth drag' },
+      { name: 'Baitcaster',  price: 1100, note: 'Reel 1.7x, smooth drag' },
     ],
   },
   {
@@ -31,8 +31,8 @@ export const SHOP_ITEMS = [
     id: 'bait', name: 'Bait', icon: 'bait',
     tiers: [
       { name: 'Earthworms',    price: 0,    note: 'Common fish love them' },
-      { name: 'Shrimp Paste',  price: 300,  note: 'Rare fish bite 1.6x more' },
-      { name: 'Golden Dough',  price: 900,  note: 'Rare fish bite 2.1x more' },
+      { name: 'Shrimp Paste',  price: 300,  note: 'Rare bites 1.6x' },
+      { name: 'Golden Dough',  price: 900,  note: 'Rare bites 2.1x' },
     ],
   },
 ];

@@ -249,7 +249,7 @@ function setupShot(name) {
     f.distance = 0.62;
     f.surge = 0.8;
   } else if (name === 'catch') {
-    w.day = 3; w.hour = 6.5; w.weather = 'clear';
+    w.day = 3; w.hour = 6.3; w.weather = 'clear';
     w.coins = 1628; w.bait = 16; w.catchesToday = 8;
     w.weightToday = 8.1; w.valueToday = 874;
     w.quest = { kind: 'count', target: 10, reward: 240, text: 'Catch 10 fish today' };

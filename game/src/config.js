@@ -59,13 +59,15 @@ export const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 export const lerp = (a, b, t) => a + (b - a) * t;
 export const easeOut = (t) => 1 - Math.pow(1 - t, 3);
 
-// Interpolate between two #rrggbb colours; used for the sky through the day.
+// Interpolate between two colours (#rrggbb or rgb(r,g,b), so mixes can be
+// mixed again — the sky greys toward overcast on top of its hour keyframes).
 export function mixColor(c1, c2, t) {
-  const p = (c, i) => parseInt(c.slice(i, i + 2), 16);
-  const r = Math.round(lerp(p(c1, 1), p(c2, 1), t));
-  const g = Math.round(lerp(p(c1, 3), p(c2, 3), t));
-  const b = Math.round(lerp(p(c1, 5), p(c2, 5), t));
-  return `rgb(${r},${g},${b})`;
+  const parse = (c) => c.startsWith('#')
+    ? [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)]
+    : c.match(/\d+/g).slice(0, 3).map(Number);
+  const a = parse(c1), b = parse(c2);
+  const [r, g, bl] = a.map((v, i) => Math.round(lerp(v, b[i], t)));
+  return `rgb(${r},${g},${bl})`;
 }
 
 export function formatHour(hour) {

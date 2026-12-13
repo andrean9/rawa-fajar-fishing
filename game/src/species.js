@@ -75,9 +75,9 @@ export function drawFish(ctx, x, y, lengthPx, sp, opts = {}) {
   ctx.translate(x, y);
   if (flip) ctx.scale(-1, 1);
   ctx.rotate(bend);
-  const body = silhouette ? '#22333d' : sp.body;
-  const belly = silhouette ? '#22333d' : sp.belly;
-  const fin = silhouette ? '#1a2831' : sp.fin;
+  const body = silhouette ? '#33505f' : sp.body;
+  const belly = silhouette ? '#33505f' : sp.belly;
+  const fin = silhouette ? '#29424f' : sp.fin;
 
   // Tail fin
   ctx.fillStyle = fin;
