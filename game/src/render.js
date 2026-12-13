@@ -106,9 +106,9 @@ function drawSky(ctx, state) {
       ctx.arc(x + dx * s, cy + dy * s, r * s, 0, Math.PI * 2);
     }
     ctx.fill();
-    ctx.fillStyle = grey > 0.4 ? 'rgba(100,115,128,0.55)' : 'rgba(244,190,150,0.5)';
+    ctx.fillStyle = grey > 0.4 ? 'rgba(100,115,128,0.4)' : 'rgba(244,190,150,0.35)';
     ctx.beginPath();
-    ctx.ellipse(x + 6 * s, cy + 20 * s, 92 * s, 15 * s, 0, 0, Math.PI * 2);
+    ctx.ellipse(x + 6 * s, cy + 18 * s, 68 * s, 12 * s, 0, 0, Math.PI * 2);
     ctx.fill();
   }
 
@@ -514,8 +514,8 @@ function drawHUD(ctx, state) {
     ctx.font = `bold 20px ${FONT}`;
     const tw = ctx.measureText(hint).width + 44;
     ctx.fillStyle = 'rgba(10,26,36,0.82)';
-    rr(ctx, (W - tw) / 2, 600, tw, 38, 19); ctx.fill();
-    text(ctx, hint, W / 2, 620, 20, '#fff7e6', 'center');
+    rr(ctx, 600 - tw / 2, 600, tw, 38, 19); ctx.fill();
+    text(ctx, hint, 600, 620, 20, '#fff7e6', 'center');
   }
 }
 

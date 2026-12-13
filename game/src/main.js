@@ -246,7 +246,7 @@ function setupShot(name) {
     f.fish = { sp, kg: 4.82, value: 1832 };
     f.tension = 0.68;
     f.stamina = 0.46;
-    f.distance = 0.62;
+    f.distance = 0.8;
     f.surge = 0.8;
   } else if (name === 'catch') {
     w.day = 3; w.hour = 6.3; w.weather = 'clear';

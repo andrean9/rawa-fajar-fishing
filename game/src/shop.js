@@ -8,7 +8,7 @@ export const SHOP_ITEMS = [
     tiers: [
       { name: 'Bamboo Rod',      price: 0,    note: 'Cast reach 62%' },
       { name: 'Fiberglass Rod',  price: 420,  note: 'Reach 82%, steadier aim' },
-      { name: 'Carbon Rod',      price: 1250, note: 'Reach 100%, pinpoint aim' },
+      { name: 'Carbon Rod',      price: 1250, note: 'Reach 100%' },
     ],
   },
   {
@@ -16,15 +16,15 @@ export const SHOP_ITEMS = [
     tiers: [
       { name: 'Hand Reel',   price: 0,    note: 'Reel speed 1.0x' },
       { name: 'Spinning Reel', price: 380, note: 'Reel speed 1.35x' },
-      { name: 'Baitcaster',  price: 1100, note: 'Reel 1.7x, smooth drag' },
+      { name: 'Baitcaster',  price: 1100, note: 'Reel 1.7x' },
     ],
   },
   {
     id: 'line', name: 'Line', icon: 'line',
     tiers: [
       { name: 'Nylon 8 lb',   price: 0,    note: 'Snaps at full tension' },
-      { name: 'Braided 20 lb', price: 350, note: 'Forgives tension spikes' },
-      { name: 'Fluoro 40 lb', price: 980,  note: 'Nearly unbreakable' },
+      { name: 'Braided 20 lb', price: 350, note: 'Forgives spikes' },
+      { name: 'Fluoro 40 lb', price: 980,  note: 'Near-unbreakable' },
     ],
   },
   {

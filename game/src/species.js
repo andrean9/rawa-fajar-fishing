@@ -162,7 +162,7 @@ export function drawFish(ctx, x, y, lengthPx, sp, opts = {}) {
     for (const s of [-1, 1]) {
       ctx.beginPath();
       ctx.moveTo(L * 0.46, Hh * 0.08 * s);
-      ctx.quadraticCurveTo(L * 0.66, Hh * 0.3 * s, L * 0.78, Hh * 0.18 * s);
+      ctx.quadraticCurveTo(L * 0.58, Hh * 0.28 * s, L * 0.66, Hh * 0.16 * s);
       ctx.stroke();
     }
   }
