@@ -427,10 +427,10 @@ function drawFightFish(ctx, state) {
   if (f.phase !== 'fighting' || !f.fish) { state.fightFishPos = null; return; }
   const sp = f.fish.sp;
   // Fish position: closer + higher as distance shrinks; leaps when surging.
-  const leap = state.frozen ? 0.82 : clamp(f.surge, 0, 1);
+  const leap = state.frozen ? 0.95 : clamp(f.surge, 0, 1);
   const x = lerp(520, 1010, f.distance);
   const baseY = WATER_Y + 60 + f.distance * 70;
-  const y = baseY - leap * 118 - (state.frozen ? 26 : Math.abs(Math.sin(state.t * 5)) * 18);
+  const y = baseY - leap * 118 - (state.frozen ? 58 : Math.abs(Math.sin(state.t * 5)) * 18);
   state.fightFishPos = { x: x - sp.len * 52, y: y - 6 };
   // Splash crown under the leap
   ctx.fillStyle = 'rgba(240,250,250,0.9)';

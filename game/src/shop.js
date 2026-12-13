@@ -23,7 +23,7 @@ export const SHOP_ITEMS = [
     id: 'line', name: 'Line', icon: 'line',
     tiers: [
       { name: 'Nylon 8 lb',   price: 0,    note: 'Snaps at full tension' },
-      { name: 'Braided 20 lb', price: 350, note: 'Forgives spikes' },
+      { name: 'Braided 20 lb', price: 350, note: 'spike-safe' },
       { name: 'Fluoro 40 lb', price: 980,  note: 'Near-unbreakable' },
     ],
   },
@@ -32,7 +32,7 @@ export const SHOP_ITEMS = [
     tiers: [
       { name: 'Earthworms',    price: 0,    note: 'Common fish love them' },
       { name: 'Shrimp Paste',  price: 300,  note: 'Rare bites 1.6x' },
-      { name: 'Golden Dough',  price: 900,  note: 'Rare bites 2.1x' },
+      { name: 'Golden Dough',  price: 900,  note: 'rare 2.1x' },
     ],
   },
 ];
